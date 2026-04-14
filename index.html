@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Newline Group | Wordings & Quality Assurance Specialist – Candidate Pack</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue: #2E9EC7;
+    --dark: #1a1a2e;
+    --mid: #2c3e50;
+    --light-bg: #f7f9fc;
+    --white: #ffffff;
+    --accent: #e8f4f9;
+    --text: #2d3748;
+    --muted: #718096;
+    --border: #e2e8f0;
+    --gold: #c9a84c;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--light-bg);
+    color: var(--text);
+    line-height: 1.7;
+  }
+
+  /* ── HEADER ── */
+  .header {
+    background: var(--white);
+    border-bottom: 3px solid var(--blue);
+    padding: 28px 0 24px;
+    text-align: center;
+  }
+
+  .presenter-tag {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 18px;
+  }
+
+  .logo-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+
+  .logo-wrap img {
+    height: 80px;
+    width: auto;
+  }
+
+  .header-tagline {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    color: var(--muted);
+    font-weight: 400;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: linear-gradient(135deg, #1a3a4f 0%, #2E9EC7 100%);
+    padding: 72px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: -40px;
+    width: 240px; height: 240px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.04);
+  }
+
+  .hero-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    padding: 6px 18px;
+    border-radius: 30px;
+    margin-bottom: 24px;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 5vw, 48px);
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 14px;
+    line-height: 1.2;
+  }
+
+  .hero-sub {
+    font-size: 17px;
+    color: rgba(255,255,255,0.85);
+    font-weight: 300;
+    margin-bottom: 36px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-stats {
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    flex-wrap: wrap;
+    max-width: 700px;
+    margin: 0 auto;
+    background: rgba(255,255,255,0.1);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  .hero-stat {
+    flex: 1;
+    min-width: 140px;
+    padding: 20px 24px;
+    border-right: 1px solid rgba(255,255,255,0.15);
+    text-align: center;
+  }
+
+  .hero-stat:last-child { border-right: none; }
+
+  .hero-stat .val {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: #fff;
+    font-weight: 700;
+    display: block;
+  }
+
+  .hero-stat .lbl {
+    font-size: 11px;
+    color: rgba(255,255,255,0.7);
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    font-weight: 500;
+    display: block;
+    margin-top: 2px;
+  }
+
+  /* ── PAGE WRAPPER ── */
+  .page { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+
+  /* ── SECTIONS ── */
+  section { padding: 60px 0; border-bottom: 1px solid var(--border); }
+  section:last-of-type { border-bottom: none; }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 10px;
+    text-align: center;
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(22px, 4vw, 32px);
+    color: var(--dark);
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 14px;
+    line-height: 1.25;
+  }
+
+  .section-intro {
+    text-align: center;
+    color: var(--muted);
+    font-size: 16px;
+    font-weight: 300;
+    max-width: 640px;
+    margin: 0 auto 44px;
+    line-height: 1.7;
+  }
+
+  /* ── ABOUT COMPANY ── */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .about-card {
+    background: var(--white);
+    border-radius: 14px;
+    padding: 28px 30px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  }
+
+  .about-card.full { grid-column: 1 / -1; }
+
+  .about-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    color: var(--dark);
+    font-weight: 700;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .about-card h3 .icon {
+    width: 34px; height: 34px;
+    border-radius: 8px;
+    background: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+
+  .about-card p {
+    color: var(--muted);
+    font-size: 14.5px;
+    line-height: 1.75;
+  }
+
+  /* ── ROLE OVERVIEW ── */
+  .role-box {
+    background: var(--white);
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+  }
+
+  .role-box-header {
+    background: linear-gradient(135deg, #1a3a4f, #2E9EC7);
+    padding: 28px 36px;
+    text-align: center;
+  }
+
+  .role-box-header h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #fff;
+    font-weight: 700;
+  }
+
+  .role-box-header p {
+    color: rgba(255,255,255,0.8);
+    font-size: 14px;
+    margin-top: 6px;
+  }
+
+  .role-box-body { padding: 36px; }
+
+  .role-box-body p {
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+
+  .responsibilities {
+    list-style: none;
+    display: grid;
+    gap: 10px;
+  }
+
+  .responsibilities li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 14.5px;
+    color: var(--text);
+    line-height: 1.65;
+  }
+
+  .responsibilities li::before {
+    content: '→';
+    color: var(--blue);
+    font-size: 14px;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+
+  /* ── IDEAL CANDIDATE ── */
+  .candidate-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 28px;
+  }
+
+  .candidate-card {
+    background: var(--white);
+    border-radius: 14px;
+    padding: 30px;
+    border: 1px solid var(--border);
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  }
+
+  .candidate-card .emoji { font-size: 36px; margin-bottom: 14px; display: block; }
+
+  .candidate-card h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    color: var(--dark);
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .candidate-card p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+
+  .skills-list {
+    background: var(--white);
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    padding: 30px 36px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  }
+
+  .skills-list h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    color: var(--dark);
+    font-weight: 700;
+    margin-bottom: 18px;
+    text-align: center;
+  }
+
+  .skills-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .skill-tag {
+    background: var(--accent);
+    color: var(--blue);
+    border: 1px solid #c2e0ef;
+    border-radius: 30px;
+    padding: 6px 16px;
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  /* ── BENEFITS ── */
+  .benefits-section { background: var(--dark); }
+
+  .benefits-section .section-label { color: #7ecfec; }
+  .benefits-section .section-title { color: #fff; }
+  .benefits-section .section-intro { color: rgba(255,255,255,0.6); }
+
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .benefit-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 14px;
+    padding: 24px 22px;
+    text-align: center;
+    transition: background 0.2s;
+  }
+
+  .benefit-card:hover { background: rgba(255,255,255,0.09); }
+
+  .benefit-icon { font-size: 28px; margin-bottom: 10px; display: block; }
+
+  .benefit-card h4 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 6px;
+  }
+
+  .benefit-card p {
+    font-size: 12.5px;
+    color: rgba(255,255,255,0.55);
+    line-height: 1.6;
+  }
+
+  /* ── INTERVIEW PROCESS ── */
+  .process-track {
+    display: flex;
+    align-items: flex-start;
+    gap: 0;
+    position: relative;
+  }
+
+  .process-step {
+    flex: 1;
+    text-align: center;
+    position: relative;
+  }
+
+  .process-step:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    top: 28px;
+    left: 50%;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, var(--blue), #c2e0ef);
+  }
+
+  .step-circle {
+    width: 56px; height: 56px;
+    border-radius: 50%;
+    background: var(--white);
+    border: 3px solid var(--blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--blue);
+    margin: 0 auto 18px;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 2px 16px rgba(46,158,199,0.2);
+  }
+
+  .process-step h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    color: var(--dark);
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .process-step p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.6;
+    max-width: 180px;
+    margin: 0 auto;
+  }
+
+  .process-note {
+    background: var(--accent);
+    border-left: 4px solid var(--blue);
+    border-radius: 0 10px 10px 0;
+    padding: 16px 22px;
+    margin-top: 40px;
+    font-size: 14px;
+    color: var(--text);
+    text-align: center;
+  }
+
+  /* ── ROLE DETAILS ── */
+  .details-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .detail-card {
+    background: var(--white);
+    border-radius: 14px;
+    padding: 28px 24px;
+    border: 1px solid var(--border);
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  }
+
+  .detail-card .d-icon {
+    font-size: 32px;
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .detail-card h4 {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+
+  .detail-card .d-val {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: var(--dark);
+    font-weight: 700;
+  }
+
+  .detail-card .d-sub {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+
+  /* ── VALUES ── */
+  .values-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .value-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: var(--white);
+    border-radius: 12px;
+    padding: 18px 20px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+  }
+
+  .value-dot {
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--blue);
+    flex-shrink: 0;
+    margin-top: 6px;
+  }
+
+  .value-item p { font-size: 14px; color: var(--text); line-height: 1.6; }
+
+  /* ── MAP ── */
+  .map-wrap {
+    background: var(--white);
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.06);
+  }
+
+  .map-header {
+    padding: 22px 30px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .map-header .m-icon {
+    width: 40px; height: 40px;
+    border-radius: 10px;
+    background: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+  }
+
+  .map-header h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    color: var(--dark);
+    font-weight: 700;
+  }
+
+  .map-header p { font-size: 13px; color: var(--muted); }
+
+  .map-wrap iframe {
+    width: 100%;
+    height: 340px;
+    border: none;
+    display: block;
+  }
+
+  /* ── CTA / FOOTER ── */
+  .cta-section {
+    background: linear-gradient(135deg, #1a3a4f 0%, #2E9EC7 100%);
+    text-align: center;
+    padding: 72px 40px;
+  }
+
+  .cta-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(24px, 4vw, 36px);
+    color: #fff;
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+
+  .cta-section p {
+    color: rgba(255,255,255,0.75);
+    font-size: 15px;
+    max-width: 540px;
+    margin: 0 auto 36px;
+    line-height: 1.7;
+  }
+
+  .cta-btn {
+    display: inline-block;
+    background: #fff;
+    color: var(--blue);
+    font-weight: 700;
+    font-size: 14px;
+    padding: 14px 36px;
+    border-radius: 40px;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,0,0,0.2); }
+
+  .footer {
+    background: var(--dark);
+    text-align: center;
+    padding: 24px;
+    font-size: 12px;
+    color: rgba(255,255,255,0.3);
+    letter-spacing: 0.5px;
+  }
+
+  /* ── DIVIDER ── */
+  .divider { width: 60px; height: 3px; background: var(--blue); margin: 0 auto 40px; border-radius: 2px; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 700px) {
+    .about-grid, .candidate-grid, .benefits-grid, .details-row, .values-grid {
+      grid-template-columns: 1fr;
+    }
+    .about-card.full { grid-column: 1; }
+    .process-track { flex-direction: column; gap: 28px; }
+    .process-step::after { display: none; }
+    .hero-stats { flex-direction: column; }
+    .hero-stat { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.15); }
+    .hero-stat:last-child { border-bottom: none; }
+    .role-box-body { padding: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="presenter-tag">Claims Recruitment Services Presents</div>
+  <div class="logo-wrap">
+    <img src="data:image/webp;base64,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" alt="Newline Group Logo">
+  </div>
+  <p class="header-tagline">Newline Group · Odyssey Re · Fairfax Financial</p>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div style="position:relative; z-index:1;">
+    <div class="hero-badge">Candidate Interview Pack</div>
+    <h1>Wordings &amp; Quality Assurance Specialist</h1>
+    <p class="hero-sub">An exciting opportunity to build a career in specialty insurance within a supportive, collaborative, and growing global group.</p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="val">Up to £32k</span>
+        <span class="lbl">Salary</span>
+      </div>
+      <div class="hero-stat">
+        <span class="val">London</span>
+        <span class="lbl">Location</span>
+      </div>
+      <div class="hero-stat">
+        <span class="val">3/2</span>
+        <span class="lbl">Office / Home</span>
+      </div>
+      <div class="hero-stat">
+        <span class="val">3–4 Wks</span>
+        <span class="lbl">Process</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div style="background: var(--white);">
+  <div class="page">
+    <section>
+      <p class="section-label">About the Company</p>
+      <h2 class="section-title">A Leading Global Specialty Insurer</h2>
+      <p class="section-intro">Newline Group is going from strength to strength. Part of the internationally recognised Odyssey Group and Fairfax Financial, you'd be joining a business with a strong track record, a global footprint, and an exceptional culture.</p>
+      <div class="divider"></div>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3><span class="icon">🌍</span> Global Reach</h3>
+          <p>Newline Group is headquartered in London with offices in the UK, Europe, Asia, Australia, Canada and Latin America. The wider Odyssey Group spans more than 35 offices across 13 countries, providing truly global reach with local expertise.</p>
+        </div>
+        <div class="about-card">
+          <h3><span class="icon">📈</span> Going from Strength to Strength</h3>
+          <p>The Group has recently posted strong financial results and continues to grow across its specialty lines. This is a genuinely exciting time to join, with real opportunities to develop your career alongside the business.</p>
+        </div>
+        <div class="about-card">
+          <h3><span class="icon">🛡️</span> Specialty Lines</h3>
+          <p>Newline underwrites international casualty, cargo and specialty business in more than 80 countries. Product lines include D&O, Financial Institutions, Professional Indemnity, Medical Malpractice, Cargo, Life Sciences, Space and Specie.</p>
+        </div>
+        <div class="about-card">
+          <h3><span class="icon">🤝</span> Collaborative Culture</h3>
+          <p>The team here is genuinely friendly and supportive. Newline prides itself on a collaborative environment where people are encouraged to learn, grow and contribute — no egos, just great people working well together.</p>
+        </div>
+        <div class="about-card full">
+          <h3><span class="icon">🎯</span> Career Development &amp; Progression</h3>
+          <p>Newline is serious about developing its people. You'll receive full support for relevant professional qualifications, with all costs covered by the company and professional subscriptions paid for you. There are genuine opportunities to progress within the Legal &amp; Wordings team and across the broader business as you build your expertise in the London insurance market.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- ROLE -->
+<div style="background: var(--light-bg);">
+  <div class="page">
+    <section>
+      <p class="section-label">The Role</p>
+      <h2 class="section-title">What You'll Be Doing</h2>
+      <p class="section-intro">This is a technical, detail-oriented role at the heart of the underwriting process — and a fantastic platform for someone early in their career to build deep expertise in insurance wordings and contract quality.</p>
+      <div class="divider"></div>
+      <div class="role-box">
+        <div class="role-box-header">
+          <h3>Wordings &amp; Quality Assurance Specialist</h3>
+          <p>Legal &amp; Wordings Department · Reports to Senior Legal &amp; Wordings Counsel</p>
+        </div>
+        <div class="role-box-body">
+          <p>Working within the Legal &amp; Wordings Department, you'll provide pre-bind quality control analysis (PBQA) to global underwriters — ensuring that insurance contracts meet legal, regulatory and business requirements before they're placed. You'll also support the team with contract preparation, review and issuance, and act as a key point of contact for internal and external stakeholders.</p>
+          <p>This is a role where communication matters as much as technical skill. You'll be liaising with underwriters, compliance, claims, brokers, cover holders and other partners, and your precision and attention to detail will make a real difference every day.</p>
+          <ul class="responsibilities">
+            <li>Conduct pre-bind quality control analysis on all required risks to ensure contracts meet business, legal and regulatory requirements</li>
+            <li>Communicate with internal and external stakeholders to implement legal, wordings or regulatory changes to insurance documentation</li>
+            <li>Provide regulatory updates affecting insurance documentation to underwriters, legal and compliance teams</li>
+            <li>Assist in the review of Newline branded wordings to ensure they're up to date and fit for purpose</li>
+            <li>Support the Legal &amp; Wordings Department and underwriters on an ongoing basis</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- IDEAL CANDIDATE -->
+<div style="background: var(--white);">
+  <div class="page">
+    <section>
+      <p class="section-label">Who We're Looking For</p>
+      <h2 class="section-title">The Ideal Candidate</h2>
+      <p class="section-intro">This role suits someone who is bright, curious and eager to build a career in the London insurance market. Two pathways stand out, but what matters most is enthusiasm for learning and a sharp eye for detail.</p>
+      <div class="divider"></div>
+      <div class="candidate-grid">
+        <div class="candidate-card">
+          <span class="emoji">🎓</span>
+          <h4>Insurance Market Graduate</h4>
+          <p>A graduate with 6–12 months of experience in the London insurance market who is keen to develop technical expertise in wordings, contract quality and regulatory compliance.</p>
+        </div>
+        <div class="candidate-card">
+          <span class="emoji">⚖️</span>
+          <h4>Legal Background</h4>
+          <p>Someone from a legal background with around 6–12 months of experience who has a genuine interest in entering the London insurance market and applying their legal skills to a specialist area.</p>
+        </div>
+      </div>
+      <div class="skills-list">
+        <h4>Key Skills &amp; Attributes</h4>
+        <div class="skills-wrap">
+          <span class="skill-tag">Strong analytical skills</span>
+          <span class="skill-tag">Excellent attention to detail</span>
+          <span class="skill-tag">Good communication skills</span>
+          <span class="skill-tag">Knowledge of Global Liability market</span>
+          <span class="skill-tag">LMA &amp; market wordings knowledge</span>
+          <span class="skill-tag">Lloyd's systems familiarity (Crystal, Risk Locator)</span>
+          <span class="skill-tag">PBQA review experience (preferred)</span>
+          <span class="skill-tag">Strong IT skills</span>
+          <span class="skill-tag">Team player</span>
+          <span class="skill-tag">Organised &amp; self-motivated</span>
+          <span class="skill-tag">LCC software (advantageous)</span>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- BENEFITS -->
+<div class="benefits-section">
+  <div class="page">
+    <section style="border-bottom: none;">
+      <p class="section-label">Benefits</p>
+      <h2 class="section-title">Why You'll Love Working Here</h2>
+      <p class="section-intro">Newline offers a generous and comprehensive benefits package designed to support your wellbeing, your finances, and your future.</p>
+      <div class="divider" style="background: rgba(255,255,255,0.2);"></div>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <span class="benefit-icon">🏖️</span>
+          <h4>25 Days Holiday</h4>
+          <p>Plus UK bank holidays, giving you plenty of time to recharge.</p>
+        </div>
+        <div class="benefit-card">
+          <span class="benefit-icon">💰</span>
+          <h4>Non-Contributory Pension</h4>
+          <p>10% employer pension contribution — you pay nothing. After 5 years, up to 3% match on voluntary contributions too.</p>
+        </div>
+        <div class="benefit-card">
+          <span class="benefit-icon">🎁</span>
+          <h4>Discretionary Bonus</h4>
+          <p>Participation in the annual discretionary bonus scheme based on individual and company performance.</p>
+        </div>
+        <div class="benefit-card">
+          <span class="benefit-icon">🏥</span>
+          <h4>Private Medical Insurance</h4>
+          <p>Non-contributory scheme covering you and your immediate family, available after successful probation.</p>
+        </div>
+        <div class="benefit-card">
+          <span class="benefit-icon">🛡️</span>
+          <h4>Life Assurance</h4>
+          <p>Death in service coverage worth 6x your base salary, providing real peace of mind.</p>
+        </div>
+        <div class="benefit-card">
+          <span class="benefit-icon">🩺</span>
+          <h4>Group Income Protection</h4>
+          <p>75% of base salary in the event of critical illness, after 13 weeks (conditions apply).</p>
+        </div>
+        <div class="benefit-card">
+          <span class="benefit-icon">🧠</span>
+          <h4>Health Assured</h4>
+          <p>Confidential counselling and support service for you and your immediate family members.</p>
+        </div>
+        <div class="benefit-card">
+          <span class="benefit-icon">🔬</span>
+          <h4>Annual Health Screening</h4>
+          <p>Free health screening for all permanent employees who have completed one year's service.</p>
+        </div>
+        <div class="benefit-card">
+          <span class="benefit-icon">❤️</span>
+          <h4>Heart Health Check</h4>
+          <p>Coronary health check every 5 years for permanent employees over 45 with one year's service.</p>
+        </div>
+        <div class="benefit-card">
+          <span class="benefit-icon">🚆</span>
+          <h4>Season Ticket Loan</h4>
+          <p>Interest-free annual season ticket loan to help with commuting costs, available after probation.</p>
+        </div>
+        <div class="benefit-card">
+          <span class="benefit-icon">💪</span>
+          <h4>Gym Subsidy</h4>
+          <p>£40 per month gym subsidy paid directly through payroll to keep you fit and active.</p>
+        </div>
+        <div class="benefit-card">
+          <span class="benefit-icon">📈</span>
+          <h4>Share Purchase Plan</h4>
+          <p>Invest in Fairfax, your parent company, with a 30% company match — available after probation.</p>
+        </div>
+        <div class="benefit-card">
+          <span class="benefit-icon">🚴</span>
+          <h4>Cycle to Work</h4>
+          <p>Government-backed scheme helping you purchase a bike through tax-efficient salary sacrifice.</p>
+        </div>
+        <div class="benefit-card">
+          <span class="benefit-icon">🎓</span>
+          <h4>Professional Qualifications</h4>
+          <p>Full financial support for relevant qualifications. Professional subscriptions are also paid for you.</p>
+        </div>
+        <div class="benefit-card">
+          <span class="benefit-icon">🎉</span>
+          <h4>Socials &amp; Charity</h4>
+          <p>Regular company-funded social events and parties, charity matching up to £1,250 pa, and a salary sacrifice giving scheme.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- ROLE DETAILS -->
+<div style="background: var(--light-bg);">
+  <div class="page">
+    <section>
+      <p class="section-label">Role Details</p>
+      <h2 class="section-title">At a Glance</h2>
+      <p class="section-intro">Everything you need to know about the practicalities of this opportunity.</p>
+      <div class="divider"></div>
+      <div class="details-row">
+        <div class="detail-card">
+          <span class="d-icon">💷</span>
+          <h4>Salary</h4>
+          <div class="d-val">Up to £32,000</div>
+          <div class="d-sub">Dependent on experience</div>
+        </div>
+        <div class="detail-card">
+          <span class="d-icon">🏢</span>
+          <h4>Working Pattern</h4>
+          <div class="d-val">Hybrid</div>
+          <div class="d-sub">3 days office · 2 days home</div>
+        </div>
+        <div class="detail-card">
+          <span class="d-icon">📍</span>
+          <h4>Location</h4>
+          <div class="d-val">London EC3</div>
+          <div class="d-sub">1 Fen Court, London EC3M 5AF</div>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- INTERVIEW PROCESS -->
+<div style="background: var(--white);">
+  <div class="page">
+    <section>
+      <p class="section-label">The Interview Process</p>
+      <h2 class="section-title">What to Expect</h2>
+      <p class="section-intro">We believe in a transparent, respectful process. Here's exactly how things will unfold — no surprises, just clear communication and a fair assessment of your potential.</p>
+      <div class="divider"></div>
+      <div class="process-track">
+        <div class="process-step">
+          <div class="step-circle">1</div>
+          <h4>Initial Conversation</h4>
+          <p>A call with Claims Recruitment Services to discuss the role, your background and your aspirations.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-circle">2</div>
+          <h4>1st Interview (Teams)</h4>
+          <p>A virtual interview via Microsoft Teams with the hiring team at Newline. A chance to explore the role in depth and ask your questions.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-circle">3</div>
+          <h4>2nd Interview (In Person)</h4>
+          <p>An in-person meeting at Newline's London office. A great opportunity to experience the environment and meet the wider team.</p>
+        </div>
+        <div class="process-step">
+          <div class="step-circle">✓</div>
+          <h4>Offer</h4>
+          <p>A prompt decision and clear communication throughout. We aim to keep you fully informed at every stage.</p>
+        </div>
+      </div>
+      <div class="process-note">
+        ⏱ &nbsp;The full process typically takes <strong>3–4 weeks</strong> from initial outreach to offer. We'll keep you updated throughout.
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- COMPANY VALUES -->
+<div style="background: var(--light-bg);">
+  <div class="page">
+    <section>
+      <p class="section-label">Company Values</p>
+      <h2 class="section-title">The Fairfax Guiding Principles</h2>
+      <p class="section-intro">As part of the Fairfax Group, Newline lives by a clear set of values that shape the culture and the way people work every day.</p>
+      <div class="divider"></div>
+      <div class="values-grid">
+        <div class="value-item"><div class="value-dot"></div><p>Honesty and integrity are essential in all relationships and will never be compromised.</p></div>
+        <div class="value-item"><div class="value-dot"></div><p>Results oriented — not political. We focus on outcomes over process.</p></div>
+        <div class="value-item"><div class="value-dot"></div><p>Team players — no egos. A collaborative, respectful style is at the heart of how we work.</p></div>
+        <div class="value-item"><div class="value-dot"></div><p>We value loyalty — to the business and to each other.</p></div>
+        <div class="value-item"><div class="value-dot"></div><p>We are hardworking, but never at the expense of our families and personal lives.</p></div>
+        <div class="value-item"><div class="value-dot"></div><p>Entrepreneurial — calculated risk-taking is encouraged. It's okay to fail; what matters is learning.</p></div>
+        <div class="value-item"><div class="value-dot"></div><p>We always emphasise downside protection and look for ways to preserve capital wisely.</p></div>
+        <div class="value-item"><div class="value-dot"></div><p>We believe in having fun — at work!</p></div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- MAP -->
+<div style="background: var(--white);">
+  <div class="page">
+    <section>
+      <p class="section-label">Our Office</p>
+      <h2 class="section-title">Find Us in the Heart of the City</h2>
+      <p class="section-intro">Newline's London headquarters is perfectly located in EC3 — the centre of the London insurance market, with excellent transport links.</p>
+      <div class="divider"></div>
+      <div class="map-wrap">
+        <div class="map-header">
+          <div class="m-icon">📍</div>
+          <div>
+            <h4>Newline Group · London HQ</h4>
+            <p>1 Fen Court, London EC3M 5AF</p>
+          </div>
+        </div>
+        <iframe
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-0.0837%2C51.5115%2C-0.0777%2C51.5145&layer=mapnik&marker=51.5130%2C-0.0807"
+          allowfullscreen
+          loading="lazy"
+          title="Newline Group Office Location – 1 Fen Court, London EC3M 5AF">
+        </iframe>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- CTA -->
+<div class="cta-section">
+  <div style="position:relative; z-index:1;">
+    <h2>Ready to Take the Next Step?</h2>
+    <p>If this sounds like the opportunity for you, we'd love to hear from you. Reach out to Claims Recruitment Services and let's have a conversation about your career.</p>
+    <a href="mailto:recruit@claimsrecruitment.com" class="cta-btn">Get in Touch</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+  Candidate Interview Pack prepared by Claims Recruitment Services on behalf of Newline Group · Odyssey Re · Fairfax Financial Holdings Limited<br>
+  This document is intended for candidate use only and is strictly confidential.
+</div>
+
+</body>
+</html>
